@@ -1,0 +1,85 @@
+name: Portafolio técnico y guion de presentación
+on:
+  push:
+    branches: [proyecto-fase-iii]
+    paths:
+      - 'fase3/portfolio/builder_source.b64'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fase3-portfolio-assets
+  cancel-in-progress: false
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar bibliotecas para Office
+        run: pip install python-pptx==1.0.2 python-docx==1.2.0
+      - name: Reconstruir generador desde fuente empaquetada
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import base64,zlib
+          packed=Path("fase3/portfolio/builder_source.b64")
+          data=base64.b64decode("".join(packed.read_text().splitlines()))
+          source=zlib.decompress(data)
+          assert len(source)>30000
+          out=Path("fase3/portfolio/build_portfolio.py")
+          out.write_bytes(source)
+          print("Source code restored:",len(source),"bytes")
+          PY
+          python -m py_compile fase3/portfolio/build_portfolio.py
+      - name: Generar presentación y documento con evidencia del repositorio
+        run: python fase3/portfolio/build_portfolio.py
+      - name: Comprobar estructura y contenido
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from pptx import Presentation
+          from docx import Document
+          folder=Path("fase3/portfolio")
+          slides=Presentation(folder/"Presentacion_Proyecto_FaseIII.pptx")
+          document=Document(folder/"Guion_Entrevista_FaseIII.docx")
+          body="\n".join(x.text for x in document.paragraphs)
+          assert len(slides.slides)==16
+          assert "1. Exposición del proyecto" in body
+          assert "2. Preguntas y respuestas" in body
+          assert sum(x.text.lstrip()[:2].isdigit() and "¿" in x.text for x in document.paragraphs)>=20
+          assert "732.18" in body
+          assert "72 horas" in body
+          for name in ("Presentacion_Proyecto_FaseIII.pptx","Guion_Entrevista_FaseIII.docx"):
+              assert (folder/name).stat().st_size>20000
+              print("VALIDATED:",name,(folder/name).stat().st_size)
+          PY
+      - name: Publicar enlaces al inicio del README
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("README.md")
+          s=p.read_text(encoding="utf-8")
+          block=("**Materiales de presentación:** "
+            "[Portafolio técnico-estratégico (PowerPoint)](fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx) · "
+            "[Guion de exposición y preguntas (Word)](fase3/portfolio/Guion_Entrevista_FaseIII.docx)\n\n")
+          if "fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx" not in s:
+              first=s.find("\n")
+              s=s[:first+1]+"\n"+block+s[first+1:]
+              p.write_text(s,encoding="utf-8")
+          PY
+      - name: Versionar los dos archivos de Office y su generador legible
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -f fase3/portfolio/builder_source.b64
+          git add README.md fase3/portfolio/build_portfolio.py
+          git add fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx fase3/portfolio/Guion_Entrevista_FaseIII.docx
+          git commit -m 'docs(fase3): publicar presentación profesional y guion oral en primera persona [skip ci]'
+          git push origin HEAD:proyecto-fase-iii
