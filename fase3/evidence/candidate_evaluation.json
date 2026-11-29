@@ -56,7 +56,7 @@
     "machines_train": 48,
     "machines_holdout": 12,
     "synthetic": true,
-    "model_sha256": "1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042",
+    "model_sha256": "45ddb9518d484e49d13cf5eb94fe27dbbc2e0d567f71318318305a6d9102552a",
     "model_variant": "RF_135_trees_warm_start",
     "stable_parent_sha256": "849ad06d182b07d578d3adf0117543953fda063a47ef56e8e60be3d3dfb3b79f"
   },
@@ -124,7 +124,7 @@
       "note": "False alarm count is per six-hour window, not deduplicated episodes"
     }
   },
-  "elapsed_seconds": 10.33,
+  "elapsed_seconds": 13.19,
   "candidate_recipe": "Stable RF 130 trees plus 5 trees with warm_start, same training partition; threshold fixed from stable validation",
   "evaluation_kind": "synthetic_fixed_recipe_experiment"
 }

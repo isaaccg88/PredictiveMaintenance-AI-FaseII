@@ -1,45 +1,45 @@
 {
   "status": "DEGRADED",
   "endpoint": "http://127.0.0.1:8010",
-  "model_sha256": "1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042",
+  "model_sha256": "45ddb9518d484e49d13cf5eb94fe27dbbc2e0d567f71318318305a6d9102552a",
   "serving_slot": "candidate",
   "threshold_ms": 500,
   "samples": 6,
   "http_2xx_count": 6,
-  "p50_ms": 732.61,
-  "p95_ms": 733.13,
+  "p50_ms": 733.47,
+  "p95_ms": 734.33,
   "responses": [
     {
       "code": 200,
-      "elapsed_ms": 732.67,
+      "elapsed_ms": 722.5,
       "slot": "candidate"
     },
     {
       "code": 200,
-      "elapsed_ms": 732.73,
+      "elapsed_ms": 734.32,
       "slot": "candidate"
     },
     {
       "code": 200,
-      "elapsed_ms": 732.55,
+      "elapsed_ms": 733.05,
       "slot": "candidate"
     },
     {
       "code": 200,
-      "elapsed_ms": 733.26,
+      "elapsed_ms": 733.89,
       "slot": "candidate"
     },
     {
       "code": 200,
-      "elapsed_ms": 732.24,
+      "elapsed_ms": 734.33,
       "slot": "candidate"
     },
     {
       "code": 200,
-      "elapsed_ms": 731.7,
+      "elapsed_ms": 732.42,
       "slot": "candidate"
     }
   ],
   "trigger": "controlled_candidate_only_runtime_latency",
-  "at_utc": "2026-11-29T18:12:58.426288+00:00"
+  "at_utc": "2026-11-29T18:19:41.567428+00:00"
 }

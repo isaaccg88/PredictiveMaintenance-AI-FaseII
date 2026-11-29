@@ -3,61 +3,6 @@
 
 [![Fase III CI/CD](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml/badge.svg?branch=proyecto-fase-iii)](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml)
 
-## Materiales de presentación del proyecto
-
-| Recurso | Contenido | Archivo |
-|---|---|---|
-| **Portafolio técnico-estratégico** | Presentación de 16 diapositivas: problema, metodología, arquitectura, resultados, MLOps/GitOps, finanzas, gobernanza y conclusiones. | [**Presentación PowerPoint (.pptx)**](fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx) |
-| **Exposición y defensa técnica** | Discurso en primera persona, organizado por diapositiva; 23 preguntas con respuestas técnicas y de gestión, y mensaje de cierre. | [**Documento Word (.docx)**](fase3/portfolio/Guion_Entrevista_FaseIII.docx) |
-
-### Presentación completa: vista previa de las 16 diapositivas
-
-![Vista general de las 16 diapositivas del portafolio técnico-estratégico](fase3/portfolio/preview/vista-general-16.jpg)
-
-*Figura P1. Vista general generada directamente a partir del PowerPoint original. Las imágenes individuales pueden ampliarse sin descargar la presentación.*
-
-<details>
-<summary><strong>Ver las 16 diapositivas por separado y ampliar cada una</strong></summary>
-
-<table>
-<tbody>
-<tr>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-01.jpg"><img src="fase3/portfolio/preview/slide-01.jpg" width="240" alt="Diapositiva 1: Portada del proyecto"></a><br><sub><strong>01.</strong> Portada del proyecto</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-02.jpg"><img src="fase3/portfolio/preview/slide-02.jpg" width="240" alt="Diapositiva 2: El problema de negocio"></a><br><sub><strong>02.</strong> El problema de negocio</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-03.jpg"><img src="fase3/portfolio/preview/slide-03.jpg" width="240" alt="Diapositiva 3: Alcance y objetivo"></a><br><sub><strong>03.</strong> Alcance y objetivo</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-04.jpg"><img src="fase3/portfolio/preview/slide-04.jpg" width="240" alt="Diapositiva 4: Método de evaluación"></a><br><sub><strong>04.</strong> Método de evaluación</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-05.jpg"><img src="fase3/portfolio/preview/slide-05.jpg" width="240" alt="Diapositiva 5: Calidad del modelo"></a><br><sub><strong>05.</strong> Calidad del modelo</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-06.jpg"><img src="fase3/portfolio/preview/slide-06.jpg" width="240" alt="Diapositiva 6: Arquitectura técnica"></a><br><sub><strong>06.</strong> Arquitectura técnica</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-07.jpg"><img src="fase3/portfolio/preview/slide-07.jpg" width="240" alt="Diapositiva 7: MLOps y GitOps"></a><br><sub><strong>07.</strong> MLOps y GitOps</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-08.jpg"><img src="fase3/portfolio/preview/slide-08.jpg" width="240" alt="Diapositiva 8: Modelos versionados"></a><br><sub><strong>08.</strong> Modelos versionados</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-09.jpg"><img src="fase3/portfolio/preview/slide-09.jpg" width="240" alt="Diapositiva 9: Rollback de modelo"></a><br><sub><strong>09.</strong> Rollback de modelo</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-10.jpg"><img src="fase3/portfolio/preview/slide-10.jpg" width="240" alt="Diapositiva 10: Monitoreo e incidentes"></a><br><sub><strong>10.</strong> Monitoreo e incidentes</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-11.jpg"><img src="fase3/portfolio/preview/slide-11.jpg" width="240" alt="Diapositiva 11: Optimización FinOps"></a><br><sub><strong>11.</strong> Optimización FinOps</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-12.jpg"><img src="fase3/portfolio/preview/slide-12.jpg" width="240" alt="Diapositiva 12: Fairness operacional"></a><br><sub><strong>12.</strong> Fairness operacional</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-13.jpg"><img src="fase3/portfolio/preview/slide-13.jpg" width="240" alt="Diapositiva 13: Impacto económico potencial"></a><br><sub><strong>13.</strong> Impacto económico potencial</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-14.jpg"><img src="fase3/portfolio/preview/slide-14.jpg" width="240" alt="Diapositiva 14: Riesgos y plan de adopción"></a><br><sub><strong>14.</strong> Riesgos y plan de adopción</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-15.jpg"><img src="fase3/portfolio/preview/slide-15.jpg" width="240" alt="Diapositiva 15: Conclusiones"></a><br><sub><strong>15.</strong> Conclusiones</sub></td>
-<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-16.jpg"><img src="fase3/portfolio/preview/slide-16.jpg" width="240" alt="Diapositiva 16: Fuentes técnicas"></a><br><sub><strong>16.</strong> Fuentes técnicas</sub></td>
-</tr>
-</tbody>
-</table>
-
-</details>
-
-### Contenido del documento de exposición y defensa
-
-El documento acompaña a las diapositivas y está estructurado en tres apartados: **exposición oral** (apertura y desarrollo de las láminas 1 a 15), **23 preguntas y respuestas** sobre decisiones de modelado, CI/CD, recuperación de versiones, métricas, costos y riesgos, y **mensaje de cierre** con los resultados demostrados y los pasos necesarios para una adopción industrial.
-
-Los dos archivos originales se conservan en formato editable. La vista previa de esta página es complementaria y no sustituye a la presentación.
-
----
-
 **Universidad Tecmilenio · Gestión de Proyectos de Inteligencia Artificial · Módulo 3 / Semana 12**  
 **Rama:** `proyecto-fase-iii` · **Proyecto:** Predictive Maintenance AI · **Caso:** manufacturera mexicana ficticia · **Horizonte del modelo:** 72 horas
 
@@ -215,13 +160,13 @@ El job **continuous-integration** de [GitHub Actions](.github/workflows/fase3.ym
 | Modelo | Versión | SHA-256 |
 |---|---|---|
 | Stable · Random Forest 130 árboles | `v2-849ad06d182b` | `849ad06d182b07d578d3adf0117543953fda063a47ef56e8e60be3d3dfb3b79f` |
-| Candidate · Random Forest 135 árboles | `v2c-1764f216eba4` | `1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042` |
+| Candidate · Random Forest 135 árboles | `v2c-45ddb9518d48` | `45ddb9518d484e49d13cf5eb94fe27dbbc2e0d567f71318318305a6d9102552a` |
 
 **Entrenamiento:** candidata construida con cinco árboles adicionales por `warm_start`, sin alterar el conjunto de entrenamiento y conservando el umbral fijado mediante validación. Los dos binarios son distintos y pasan los controles de integridad.
 
-**Tracking MLflow:** experimento `PredictiveMaintenanceAI_Actividad8_V2`, run `cb1a29e5f5ee4e86a918b402253efefb`.  
-**Commit de origen:** `b392fd322d5045ec5d49dbabab8fd858110fa66b`.  
-**Ejecución completa:** [GitHub Actions #46293722986](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46293722986).
+**Tracking MLflow:** experimento `PredictiveMaintenanceAI_Actividad8_V2`, run `31cce97b4c8b4484ae42618a03eafcbb`.  
+**Commit de origen:** `484ff50083958945ccfa13e68c03d6c2bbc1435b`.  
+**Ejecución completa:** [GitHub Actions #46294369033](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46294369033).
 
 </details>
 
@@ -323,16 +268,16 @@ El p95 no sustituye el SLI de oportunidad. Con 12 peticiones, un error consume m
 ### 5.3 Auditoría operacional nueva de Fase III
 
 <!-- F3-OPERATIONS-START -->
-| Métrica de la ejecución #46293722986 | Resultado |
+| Métrica de la ejecución #46294369033 | Resultado |
 |---|---:|
 | Versión inicial | **`v2-849ad06d182b`** |
-| Versión candidata validada | **`v2c-1764f216eba4`** |
+| Versión candidata validada | **`v2c-45ddb9518d48`** |
 | Modelos binarios distintos | **Sí, SHA-256 diferentes** |
 | Solicitudes `/predict` en candidata final | **18** |
 | Respuestas HTTP 5xx del backend final | **0** |
 | Éxito backend de la muestra final | **100.0%** |
-| Latencia p95 backend final | **113.062 ms** |
-| Latencia p95 degradada, medida en el router | **733.13 ms** |
+| Latencia p95 backend final | **28.943 ms** |
+| Latencia p95 degradada, medida en el router | **734.33 ms** |
 | Umbral diagnóstico de latencia | **500 ms** |
 | Promociones / rollback de modelo | **2 / 1** |
 | SHA tras rollback | **`849ad06d182b` (stable)** |
@@ -352,7 +297,7 @@ El p95 no sustituye el SLI de oportunidad. Con 12 peticiones, un error consume m
 
 **Figura 12.** Secuencia verificable de promoción, degradación, rollback y re-promoción, con versiones y hashes.
 
-[Auditoría completa](fase3/evidence/operations_audit.json) · [Muestras de latencia degradada](fase3/evidence/router_degradation.json) · [Estado restaurado](fase3/evidence/router_restored.json) · [GitHub Actions #46293722986](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46293722986).
+[Auditoría completa](fase3/evidence/operations_audit.json) · [Muestras de latencia degradada](fase3/evidence/router_degradation.json) · [Estado restaurado](fase3/evidence/router_restored.json) · [GitHub Actions #46294369033](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46294369033).
 <!-- F3-OPERATIONS-END -->
 
 [JSON de auditoría](fase3/evidence/operations_audit.json) · [Regresión de latencia observada](fase3/evidence/router_degradation.json) · [Comprobación después del rollback](fase3/evidence/router_restored.json).

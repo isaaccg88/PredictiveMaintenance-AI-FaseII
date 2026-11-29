@@ -29,8 +29,8 @@
     }
   },
   "candidate": {
-    "version": "v2c-1764f216eba4",
-    "sha256": "1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042",
+    "version": "v2c-45ddb9518d48",
+    "sha256": "45ddb9518d484e49d13cf5eb94fe27dbbc2e0d567f71318318305a6d9102552a",
     "trees": 135,
     "pilot": {
       "samples": 4896,

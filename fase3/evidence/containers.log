@@ -1,74 +1,74 @@
-dashboard-1  | 
-dashboard-1  | Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
-dashboard-1  | 
-dashboard-1  | 
-dashboard-1  |   You can now view your Streamlit app in your browser.
-dashboard-1  | 
-dashboard-1  |   URL: http://0.0.0.0:8510
-dashboard-1  | 
 api-stable-1  | INFO:     Started server process [1]
 api-stable-1  | INFO:     Waiting for application startup.
 api-stable-1  | INFO:     Application startup complete.
-api-stable-1  | INFO:     Uvicorn running on http://0.0.0.0:8008 (Press CTRL+C to quit)
-api-stable-1  | INFO:     127.0.0.1:51378 - "GET /health HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43408 - "GET /model/info HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43420 - "GET /health HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43422 - "GET /machines HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43434 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43438 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43452 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.1:43468 - "GET /history HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33376 - "GET /model/info HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33380 - "GET /machines HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33390 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33400 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33402 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:33418 - "GET /history HTTP/1.1" 200 OK
-api-stable-1  | INFO:     127.0.0.1:51470 - "GET /health HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52468 - "GET /model/info HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52480 - "GET /machines HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52484 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52488 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52494 - "POST /predict HTTP/1.1" 200 OK
-api-stable-1  | INFO:     172.18.0.4:52510 - "GET /history HTTP/1.1" 200 OK
+api-stable-1     | INFO:     Uvicorn running on http://0.0.0.0:8008 (Press CTRL+C to quit)
+api-stable-1     | INFO:     127.0.0.1:35978 - "GET /health HTTP/1.1" 200 OK
 api-candidate-1  | INFO:     Started server process [1]
 api-candidate-1  | INFO:     Waiting for application startup.
 api-candidate-1  | INFO:     Application startup complete.
 api-candidate-1  | INFO:     Uvicorn running on http://0.0.0.0:8008 (Press CTRL+C to quit)
-api-candidate-1  | INFO:     127.0.0.1:51368 - "GET /health HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50742 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50748 - "GET /health HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50764 - "GET /machines HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50780 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50794 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50810 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:50820 - "GET /history HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40484 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40486 - "GET /machines HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40496 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40508 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40514 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40520 - "GET /history HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40526 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     127.0.0.1:51460 - "GET /health HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:40530 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51506 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51518 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51522 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51524 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51526 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49382 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49388 - "GET /health HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49400 - "GET /machines HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49412 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49428 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49436 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.1:49448 - "GET /history HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51532 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51538 - "GET /machines HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51540 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51544 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51546 - "POST /predict HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51562 - "GET /history HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51566 - "GET /model/info HTTP/1.1" 200 OK
-api-candidate-1  | INFO:     172.18.0.4:51570 - "GET /metrics HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     127.0.0.1:35988 - "GET /health HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44630 - "GET /model/info HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44638 - "GET /health HTTP/1.1" 200 OK
+dashboard-1      | 
+api-stable-1     | INFO:     172.18.0.1:37420 - "GET /model/info HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.1:37422 - "GET /health HTTP/1.1" 200 OK
+dashboard-1      | Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+dashboard-1      | 
+dashboard-1      | 
+dashboard-1      |   You can now view your Streamlit app in your browser.
+api-candidate-1  | INFO:     172.18.0.1:44646 - "GET /machines HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.1:37424 - "GET /machines HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44658 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44672 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.1:37440 - "POST /predict HTTP/1.1" 200 OK
+dashboard-1      | 
+api-stable-1     | INFO:     172.18.0.1:37456 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.1:37466 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44682 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.1:37476 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:44684 - "GET /history HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:46226 - "GET /model/info HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33126 - "GET /model/info HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:46234 - "GET /machines HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33134 - "GET /machines HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:46250 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33136 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:46264 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33146 - "POST /predict HTTP/1.1" 200 OK
+dashboard-1      |   URL: http://0.0.0.0:8510
+api-candidate-1  | INFO:     172.18.0.4:33154 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33162 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33172 - "GET /model/info HTTP/1.1" 200 OK
+dashboard-1      | 
+api-stable-1     | INFO:     172.18.0.4:46272 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     127.0.0.1:33834 - "GET /health HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:46286 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:33182 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59148 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     127.0.0.1:33834 - "GET /health HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36234 - "GET /model/info HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36236 - "GET /machines HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36242 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36256 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36260 - "POST /predict HTTP/1.1" 200 OK
+api-stable-1     | INFO:     172.18.0.4:36264 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59164 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59172 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59178 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59194 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48462 - "GET /model/info HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48478 - "GET /health HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48492 - "GET /machines HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48498 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48512 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48522 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.1:48530 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59206 - "GET /model/info HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59222 - "GET /machines HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59230 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59232 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59242 - "POST /predict HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59254 - "GET /history HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59256 - "GET /model/info HTTP/1.1" 200 OK
+api-candidate-1  | INFO:     172.18.0.4:59270 - "GET /metrics HTTP/1.1" 200 OK

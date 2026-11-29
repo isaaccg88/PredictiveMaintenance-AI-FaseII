@@ -4,14 +4,14 @@
   "model_sha256": "849ad06d182b07d578d3adf0117543953fda063a47ef56e8e60be3d3dfb3b79f",
   "model_relative_path": "actividad8/artifacts/model_v2.joblib",
   "metadata_relative_path": "actividad8/artifacts/metadata_v2.json",
-  "source_commit": "b392fd322d5045ec5d49dbabab8fd858110fa66b",
-  "ci_run_id": "46293722986",
-  "created_at_utc": "2026-11-29T18:11:47.022078+00:00",
+  "source_commit": "484ff50083958945ccfa13e68c03d6c2bbc1435b",
+  "ci_run_id": "46294369033",
+  "created_at_utc": "2026-11-29T18:18:20.505326+00:00",
   "generator": "synthetic_V2_seed_20261114",
   "evaluation_partition": "12_unseen_machines_pilot",
   "time_horizon_hours": 72,
   "synthetic": true,
-  "mlflow_run_id": "cb1a29e5f5ee4e86a918b402253efefb",
+  "mlflow_run_id": "31cce97b4c8b4484ae42618a03eafcbb",
   "mlflow_experiment": "PredictiveMaintenanceAI_Actividad8_V2",
   "quality_gates": {
     "precision": {
