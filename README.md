@@ -3,6 +3,61 @@
 
 [![Fase III CI/CD](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml/badge.svg?branch=proyecto-fase-iii)](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml)
 
+## Materiales de presentación del proyecto
+
+| Recurso | Contenido | Archivo |
+|---|---|---|
+| **Portafolio técnico-estratégico** | Presentación de 16 diapositivas: problema, metodología, arquitectura, resultados, MLOps/GitOps, finanzas, gobernanza y conclusiones. | [**Presentación PowerPoint (.pptx)**](fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx) |
+| **Exposición y defensa técnica** | Discurso en primera persona, organizado por diapositiva; 23 preguntas con respuestas técnicas y de gestión, y mensaje de cierre. | [**Documento Word (.docx)**](fase3/portfolio/Guion_Entrevista_FaseIII.docx) |
+
+### Presentación completa: vista previa de las 16 diapositivas
+
+![Vista general de las 16 diapositivas del portafolio técnico-estratégico](fase3/portfolio/preview/vista-general-16.jpg)
+
+*Figura P1. Vista general generada directamente a partir del PowerPoint original. Las imágenes individuales pueden ampliarse sin descargar la presentación.*
+
+<details>
+<summary><strong>Ver las 16 diapositivas por separado y ampliar cada una</strong></summary>
+
+<table>
+<tbody>
+<tr>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-01.jpg"><img src="fase3/portfolio/preview/slide-01.jpg" width="240" alt="Diapositiva 1: Portada del proyecto"></a><br><sub><strong>01.</strong> Portada del proyecto</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-02.jpg"><img src="fase3/portfolio/preview/slide-02.jpg" width="240" alt="Diapositiva 2: El problema de negocio"></a><br><sub><strong>02.</strong> El problema de negocio</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-03.jpg"><img src="fase3/portfolio/preview/slide-03.jpg" width="240" alt="Diapositiva 3: Alcance y objetivo"></a><br><sub><strong>03.</strong> Alcance y objetivo</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-04.jpg"><img src="fase3/portfolio/preview/slide-04.jpg" width="240" alt="Diapositiva 4: Método de evaluación"></a><br><sub><strong>04.</strong> Método de evaluación</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-05.jpg"><img src="fase3/portfolio/preview/slide-05.jpg" width="240" alt="Diapositiva 5: Calidad del modelo"></a><br><sub><strong>05.</strong> Calidad del modelo</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-06.jpg"><img src="fase3/portfolio/preview/slide-06.jpg" width="240" alt="Diapositiva 6: Arquitectura técnica"></a><br><sub><strong>06.</strong> Arquitectura técnica</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-07.jpg"><img src="fase3/portfolio/preview/slide-07.jpg" width="240" alt="Diapositiva 7: MLOps y GitOps"></a><br><sub><strong>07.</strong> MLOps y GitOps</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-08.jpg"><img src="fase3/portfolio/preview/slide-08.jpg" width="240" alt="Diapositiva 8: Modelos versionados"></a><br><sub><strong>08.</strong> Modelos versionados</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-09.jpg"><img src="fase3/portfolio/preview/slide-09.jpg" width="240" alt="Diapositiva 9: Rollback de modelo"></a><br><sub><strong>09.</strong> Rollback de modelo</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-10.jpg"><img src="fase3/portfolio/preview/slide-10.jpg" width="240" alt="Diapositiva 10: Monitoreo e incidentes"></a><br><sub><strong>10.</strong> Monitoreo e incidentes</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-11.jpg"><img src="fase3/portfolio/preview/slide-11.jpg" width="240" alt="Diapositiva 11: Optimización FinOps"></a><br><sub><strong>11.</strong> Optimización FinOps</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-12.jpg"><img src="fase3/portfolio/preview/slide-12.jpg" width="240" alt="Diapositiva 12: Fairness operacional"></a><br><sub><strong>12.</strong> Fairness operacional</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-13.jpg"><img src="fase3/portfolio/preview/slide-13.jpg" width="240" alt="Diapositiva 13: Impacto económico potencial"></a><br><sub><strong>13.</strong> Impacto económico potencial</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-14.jpg"><img src="fase3/portfolio/preview/slide-14.jpg" width="240" alt="Diapositiva 14: Riesgos y plan de adopción"></a><br><sub><strong>14.</strong> Riesgos y plan de adopción</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-15.jpg"><img src="fase3/portfolio/preview/slide-15.jpg" width="240" alt="Diapositiva 15: Conclusiones"></a><br><sub><strong>15.</strong> Conclusiones</sub></td>
+<td align="center" valign="top"><a href="fase3/portfolio/preview/slide-16.jpg"><img src="fase3/portfolio/preview/slide-16.jpg" width="240" alt="Diapositiva 16: Fuentes técnicas"></a><br><sub><strong>16.</strong> Fuentes técnicas</sub></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+### Contenido del documento de exposición y defensa
+
+El documento acompaña a las diapositivas y está estructurado en tres apartados: **exposición oral** (apertura y desarrollo de las láminas 1 a 15), **23 preguntas y respuestas** sobre decisiones de modelado, CI/CD, recuperación de versiones, métricas, costos y riesgos, y **mensaje de cierre** con los resultados demostrados y los pasos necesarios para una adopción industrial.
+
+Los dos archivos originales se conservan en formato editable. La vista previa de esta página es complementaria y no sustituye a la presentación.
+
+---
+
 **Universidad Tecmilenio · Gestión de Proyectos de Inteligencia Artificial · Módulo 3 / Semana 12**  
 **Rama:** `proyecto-fase-iii` · **Proyecto:** Predictive Maintenance AI · **Caso:** manufacturera mexicana ficticia · **Horizonte del modelo:** 72 horas
 
