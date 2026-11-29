@@ -1,4 +1,7 @@
 # 🏭 Predictive Maintenance AI | Proyecto Fase III — Resultados
+
+**Materiales de presentación:** [Portafolio técnico-estratégico (PowerPoint)](fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx) · [Guion de exposición y preguntas (Word)](fase3/portfolio/Guion_Entrevista_FaseIII.docx)
+
 ### MLOps · GitOps · Despliegue continuo simulado · Observabilidad · Portfolio técnico-estratégico
 
 [![Fase III CI/CD](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml/badge.svg?branch=proyecto-fase-iii)](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml)
