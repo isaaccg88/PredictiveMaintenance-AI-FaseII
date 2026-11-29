@@ -1,0 +1,74 @@
+name: Fase III - Vistas previas del portafolio
+on:
+  push:
+    branches: [proyecto-fase-iii]
+    paths:
+      - 'fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx'
+      - 'fase3/portfolio/render_previews.py'
+      - '.github/workflows/fase3-portfolio-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-previews-fase-iii
+  cancel-in-progress: true
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Recuperar presentación auténtica del repositorio
+        uses: actions/checkout@v4
+      - name: Instalar renderizador de PowerPoint y utilidades de PDF
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-impress poppler-utils fonts-dejavu-core
+      - name: Preparar librerías de imágenes
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check Pillow==11.2.1 python-pptx==1.0.2
+      - name: Renderizar 16 diapositivas y crear mosaico completo
+        run: python -m fase3.portfolio.render_previews
+      - name: Verificar que el índice y los archivos sean visualizables
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from PIL import Image
+          folder=Path('fase3/portfolio/preview')
+          slide_files=sorted(folder.glob('slide-*.jpg'))
+          assert len(slide_files)==16, len(slide_files)
+          metadata=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
+          origin=Path('fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx')
+          assert metadata['source_sha256']==hashlib.sha256(origin.read_bytes()).hexdigest()
+          assert metadata['slide_count']==16 and len(metadata['slides'])==16
+          for slide in slide_files:
+              with Image.open(slide) as im:
+                  assert im.verify() is None
+              assert slide.stat().st_size>10000
+          with Image.open(folder/'vista-general-16.jpg') as im:
+              assert im.width>1200 and im.height>800
+          markdown=Path('README.md').read_text(encoding='utf-8')
+          assert '## Materiales de presentación del proyecto' in markdown
+          assert 'Guion_Entrevista_FaseIII.docx' in markdown
+          assert 'Presentacion_Proyecto_FaseIII.pptx' in markdown
+          for i in range(1,17):
+              assert f'preview/slide-{i:02d}.jpg' in markdown
+          assert 'preview/vista-general-16.jpg' in markdown
+          print('16 diapositivas verificadas y enlazadas en README.')
+          PY
+      - name: Publicar miniaturas y vista general en la rama Fase III
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add fase3/portfolio/preview/
+          if git diff --cached --quiet; then
+            echo "Las imágenes ya están actualizadas"
+            exit 0
+          fi
+          git commit -m "docs(portfolio): publicar galería fiel de 16 diapositivas [skip ci]"
+          git push origin HEAD:proyecto-fase-iii
