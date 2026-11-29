@@ -1,0 +1,106 @@
+{
+  "source": "fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx",
+  "source_sha256": "72c971d74a605be2e160f96638c5566ace3fd82887ea58d0bfca9ac192a1b268",
+  "slide_count": 16,
+  "method": "LibreOffice PPTX to PDF; Poppler to JPEG; Pillow gallery",
+  "preview_only": true,
+  "slides": [
+    {
+      "number": 1,
+      "title": "Presentación",
+      "image": "fase3/portfolio/preview/slide-01.jpg",
+      "sha256": "a0651240e81a90215b759f7f2e0e41ace558b953ada3985fcfce72c556a17e21"
+    },
+    {
+      "number": 2,
+      "title": "Problema de negocio",
+      "image": "fase3/portfolio/preview/slide-02.jpg",
+      "sha256": "9f652b3a60d15d7fa4c584988c7a94c3abc0f801b37692a6519d3866d11e996d"
+    },
+    {
+      "number": 3,
+      "title": "Alcance y objetivo",
+      "image": "fase3/portfolio/preview/slide-03.jpg",
+      "sha256": "9d87ba248d0152a271d2fec07859af31ecfe6d9bd16a331645b7cf27e3a99b16"
+    },
+    {
+      "number": 4,
+      "title": "Método de evaluación",
+      "image": "fase3/portfolio/preview/slide-04.jpg",
+      "sha256": "97977c8d30d13c3e6a85ad233a92b674232ea7fc346c7d6395d0008e304763ce"
+    },
+    {
+      "number": 5,
+      "title": "Calidad del modelo",
+      "image": "fase3/portfolio/preview/slide-05.jpg",
+      "sha256": "c803fb45e449733eaf54bd1b2c8c988aa3a6aee6795cad25bdeaaf6588905678"
+    },
+    {
+      "number": 6,
+      "title": "Arquitectura",
+      "image": "fase3/portfolio/preview/slide-06.jpg",
+      "sha256": "5b2d63e484a070e14361fc2c70aad02cb4e63745243072c0f44d2f6099ee87c1"
+    },
+    {
+      "number": 7,
+      "title": "MLOps y GitOps",
+      "image": "fase3/portfolio/preview/slide-07.jpg",
+      "sha256": "926aa0d65af5a099d82b18620706c35414416b6e04d15a692d5d465d4f31c51d"
+    },
+    {
+      "number": 8,
+      "title": "Dos versiones reales",
+      "image": "fase3/portfolio/preview/slide-08.jpg",
+      "sha256": "4ad1adad5707ae34c1f59f76ff53c0be9d15f7e8ef6779174064109fa4200ab5"
+    },
+    {
+      "number": 9,
+      "title": "Rollback de modelo",
+      "image": "fase3/portfolio/preview/slide-09.jpg",
+      "sha256": "a91c4c077a0d8b14f45c1b29884b1019892b3d779ac3b791775b76324b5fc8a7"
+    },
+    {
+      "number": 10,
+      "title": "Monitoreo",
+      "image": "fase3/portfolio/preview/slide-10.jpg",
+      "sha256": "9abcf10cde0f04c0db10b9e683e24749a9079a3af505198b5c2c072b983638b8"
+    },
+    {
+      "number": 11,
+      "title": "FinOps",
+      "image": "fase3/portfolio/preview/slide-11.jpg",
+      "sha256": "cb5aace1ff7fa75e3c8740a08fb8be2c22b8e08c2ede8cc0cb4cc433ae29fa87"
+    },
+    {
+      "number": 12,
+      "title": "Fairness operacional",
+      "image": "fase3/portfolio/preview/slide-12.jpg",
+      "sha256": "18f3c7246eed568ba75a70c962045e8026eb15f91271bad852d9cf586cc6fb4d"
+    },
+    {
+      "number": 13,
+      "title": "Impacto económico",
+      "image": "fase3/portfolio/preview/slide-13.jpg",
+      "sha256": "2455aca07f7286bb53d48c6211207ce5373b8deae55b27c62fbb7c983f60a5d3"
+    },
+    {
+      "number": 14,
+      "title": "Riesgos y adopción",
+      "image": "fase3/portfolio/preview/slide-14.jpg",
+      "sha256": "9ac9e3f4b143915998d9dfd16c21db338a039f91a223c6824934514405f0d839"
+    },
+    {
+      "number": 15,
+      "title": "Conclusiones",
+      "image": "fase3/portfolio/preview/slide-15.jpg",
+      "sha256": "4322f3579619df38f62b6bb8c13472cf222e564de12afaeb6c24b1566e6b2d02"
+    },
+    {
+      "number": 16,
+      "title": "Fuentes técnicas",
+      "image": "fase3/portfolio/preview/slide-16.jpg",
+      "sha256": "730862ead71d287f482f0f92f8041fcc96a8031c16b1b36f0742f7fb552d8822"
+    }
+  ],
+  "overview": "fase3/portfolio/preview/vista-general-16.jpg"
+}
