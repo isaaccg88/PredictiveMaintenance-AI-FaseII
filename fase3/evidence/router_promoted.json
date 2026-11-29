@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "endpoint": "http://127.0.0.1:8010",
-  "model_sha256": "9fe817b1059cae42b38fca17fde2a5cdd452dbef6ccf28d7215be7647f2976c6",
+  "model_sha256": "1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042",
   "model_slot": "candidate",
   "serving_slot": "candidate",
   "horizon_hours": 72,
@@ -11,23 +11,23 @@
   "predictions": [
     {
       "machine_id": "PM-049",
-      "trace_id": "653b5dc9-a20e-4acc-a63e-2711dfcf1930",
+      "trace_id": "bc13db5e-e83c-43f5-bc4b-2ef01cca06c4",
       "probability_72h": 0.451654,
-      "elapsed_ms": 30.354
+      "elapsed_ms": 32.183
     },
     {
       "machine_id": "PM-050",
-      "trace_id": "fcb596e8-d3b8-4b9e-a97e-a4cd320ce8d7",
+      "trace_id": "d774737e-4852-4612-93b4-449ed8688751",
       "probability_72h": 0.000101,
-      "elapsed_ms": 28.46
+      "elapsed_ms": 21.705
     },
     {
       "machine_id": "PM-051",
-      "trace_id": "f86553aa-618c-40a2-9fe6-c877498ec7b2",
+      "trace_id": "5e741d12-9c78-4a70-9684-9477a6a432c2",
       "probability_72h": 0.118575,
-      "elapsed_ms": 29.471
+      "elapsed_ms": 38.999
     }
   ],
-  "elapsed_ms": 107.41,
-  "at_utc": "2026-11-23T19:20:15.775234+00:00"
+  "elapsed_ms": 115.29,
+  "at_utc": "2026-11-29T18:12:53.757454+00:00"
 }

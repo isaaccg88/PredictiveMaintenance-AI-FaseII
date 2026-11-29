@@ -1,7 +1,4 @@
 # 🏭 Predictive Maintenance AI | Proyecto Fase III — Resultados
-
-**Materiales de presentación:** [Portafolio técnico-estratégico (PowerPoint)](fase3/portfolio/Presentacion_Proyecto_FaseIII.pptx) · [Guion de exposición y preguntas (Word)](fase3/portfolio/Guion_Entrevista_FaseIII.docx)
-
 ### MLOps · GitOps · Despliegue continuo simulado · Observabilidad · Portfolio técnico-estratégico
 
 [![Fase III CI/CD](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml/badge.svg?branch=proyecto-fase-iii)](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/workflows/fase3.yml)
@@ -163,13 +160,13 @@ El job **continuous-integration** de [GitHub Actions](.github/workflows/fase3.ym
 | Modelo | Versión | SHA-256 |
 |---|---|---|
 | Stable · Random Forest 130 árboles | `v2-849ad06d182b` | `849ad06d182b07d578d3adf0117543953fda063a47ef56e8e60be3d3dfb3b79f` |
-| Candidate · Random Forest 135 árboles | `v2c-9fe817b1059c` | `9fe817b1059cae42b38fca17fde2a5cdd452dbef6ccf28d7215be7647f2976c6` |
+| Candidate · Random Forest 135 árboles | `v2c-1764f216eba4` | `1764f216eba4253e7036a8d0108372a87053798204aa35cb9be833107e316042` |
 
 **Entrenamiento:** candidata construida con cinco árboles adicionales por `warm_start`, sin alterar el conjunto de entrenamiento y conservando el umbral fijado mediante validación. Los dos binarios son distintos y pasan los controles de integridad.
 
-**Tracking MLflow:** experimento `PredictiveMaintenanceAI_Actividad8_V2`, run `1ac3b0ae08eb412b90074dff62900ce5`.  
-**Commit de origen:** `1fc4f45376b013495d2d8799da4d5705c97b0957`.  
-**Ejecución completa:** [GitHub Actions #45247484388](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/45247484388).
+**Tracking MLflow:** experimento `PredictiveMaintenanceAI_Actividad8_V2`, run `cb1a29e5f5ee4e86a918b402253efefb`.  
+**Commit de origen:** `b392fd322d5045ec5d49dbabab8fd858110fa66b`.  
+**Ejecución completa:** [GitHub Actions #46293722986](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46293722986).
 
 </details>
 
@@ -271,16 +268,16 @@ El p95 no sustituye el SLI de oportunidad. Con 12 peticiones, un error consume m
 ### 5.3 Auditoría operacional nueva de Fase III
 
 <!-- F3-OPERATIONS-START -->
-| Métrica de la ejecución #45247484388 | Resultado |
+| Métrica de la ejecución #46293722986 | Resultado |
 |---|---:|
 | Versión inicial | **`v2-849ad06d182b`** |
-| Versión candidata validada | **`v2c-9fe817b1059c`** |
+| Versión candidata validada | **`v2c-1764f216eba4`** |
 | Modelos binarios distintos | **Sí, SHA-256 diferentes** |
 | Solicitudes `/predict` en candidata final | **18** |
 | Respuestas HTTP 5xx del backend final | **0** |
 | Éxito backend de la muestra final | **100.0%** |
-| Latencia p95 backend final | **40.789 ms** |
-| Latencia p95 degradada, medida en el router | **732.18 ms** |
+| Latencia p95 backend final | **113.062 ms** |
+| Latencia p95 degradada, medida en el router | **733.13 ms** |
 | Umbral diagnóstico de latencia | **500 ms** |
 | Promociones / rollback de modelo | **2 / 1** |
 | SHA tras rollback | **`849ad06d182b` (stable)** |
@@ -300,7 +297,7 @@ El p95 no sustituye el SLI de oportunidad. Con 12 peticiones, un error consume m
 
 **Figura 12.** Secuencia verificable de promoción, degradación, rollback y re-promoción, con versiones y hashes.
 
-[Auditoría completa](fase3/evidence/operations_audit.json) · [Muestras de latencia degradada](fase3/evidence/router_degradation.json) · [Estado restaurado](fase3/evidence/router_restored.json) · [GitHub Actions #45247484388](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/45247484388).
+[Auditoría completa](fase3/evidence/operations_audit.json) · [Muestras de latencia degradada](fase3/evidence/router_degradation.json) · [Estado restaurado](fase3/evidence/router_restored.json) · [GitHub Actions #46293722986](https://github.com/isaaccg88/PredictiveMaintenance-AI-FaseII/actions/runs/46293722986).
 <!-- F3-OPERATIONS-END -->
 
 [JSON de auditoría](fase3/evidence/operations_audit.json) · [Regresión de latencia observada](fase3/evidence/router_degradation.json) · [Comprobación después del rollback](fase3/evidence/router_restored.json).

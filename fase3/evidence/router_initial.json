@@ -11,23 +11,23 @@
   "predictions": [
     {
       "machine_id": "PM-049",
-      "trace_id": "63f199d9-b5ba-43f9-99c8-3de2743bf7e6",
+      "trace_id": "bdc3f2d7-0ebe-48c8-9d8c-9fb34163f20b",
       "probability_72h": 0.456846,
-      "elapsed_ms": 33.382
+      "elapsed_ms": 32.013
     },
     {
       "machine_id": "PM-050",
-      "trace_id": "ff12e646-567f-451b-ad30-17963fcf3be8",
+      "trace_id": "b5415954-abfd-4eea-ad99-fcfaf65ccc29",
       "probability_72h": 0.0,
-      "elapsed_ms": 31.986
+      "elapsed_ms": 31.632
     },
     {
       "machine_id": "PM-051",
-      "trace_id": "59abdc4b-00f4-4c20-8ebd-9c35e6198a65",
+      "trace_id": "70d7a694-b998-4b14-9980-e00ad5079e8a",
       "probability_72h": 0.114736,
-      "elapsed_ms": 30.606
+      "elapsed_ms": 31.841
     }
   ],
-  "elapsed_ms": 129.51,
-  "at_utc": "2026-11-23T19:20:15.525425+00:00"
+  "elapsed_ms": 120.38,
+  "at_utc": "2026-11-29T18:12:53.482603+00:00"
 }
